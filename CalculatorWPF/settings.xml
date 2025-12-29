@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SettingsModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <IsDigitGroupingEnabled>true</IsDigitGroupingEnabled>
+  <CalculatorMode>Programmer</CalculatorMode>
+  <ProgrammerBase>HEX</ProgrammerBase>
+</SettingsModel>

@@ -1,0 +1,72 @@
+## === Sursa: .gitignore oficial Visual Studio ===
+
+# Folderul VS
+.vs/
+
+# Folderele de build
+[Bb]in/
+[Oo]bj/
+out/
+TestResults/
+Build/
+
+# Nu urca fisierele de lucru
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Fisiere de backup
+*.bak
+*.old
+*.orig
+
+# Loguri temporare
+*.log
+*.tlog
+
+# Nu urca pachete si dependinte locale
+packages/
+*.nupkg
+project.lock.json
+
+# Fisiere temporare, cache
+*.tmp
+*.cache
+*.temp
+
+# Nu urca setarile IDE-urilor JetBrains/ReSharper/VSCode
+_ReSharper*/
+.idea/
+.vscode/
+*.DotSettings.user
+
+# Nu urca fisierele de deployment temporar
+*.publish.xml
+
+# Fisierele de baza de date generate local
+*.mdf
+*.ldf
+
+# Fisiere de configurare sistem (Windows/Mac)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Fisiere de debuggare/dump
+*.pdb
+*.psess
+*.vsp
+*.vspx
+
+# Nu urca fisierele de configurare Rider
+*.sln.iml
+
+# Fisierele generate de designer-ul XAML/WPF
+*.designer.cs
+
+# Secret user-specific files (de exemplu, parola la connection string)
+appsettings.Development.json
+secrets.json
